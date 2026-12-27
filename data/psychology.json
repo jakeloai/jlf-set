@@ -1,0 +1,769 @@
+{
+  "gaps": [
+    {
+      "id": "control",
+      "name": "Control & Certainty",
+      "essence": "The need to feel in charge of one's money, assets and circumstances rather than at the mercy of events.",
+      "lines": [
+        "At the end of the day, having a clear handle on where things stand is what gives you real peace of mind.",
+        "Nobody likes the feeling of being in the dark about something they own — knowing where you stand puts you right back in the driver's seat.",
+        "Taking charge of this early is what separates people who stay on top of things from people who get caught off guard."
+      ]
+    },
+    {
+      "id": "pride",
+      "name": "Pride, Status & Self-Validation",
+      "essence": "The desire to prove to oneself (and others) that one is sharp, capable and not easily fooled or ordinary.",
+      "lines": [
+        "Making the right call here is one of those quiet wins that confirms you know how to handle things.",
+        "People who move early and make their own informed calls tend to be the ones who stay ahead — I have a feeling you'll see this the same way.",
+        "This is the kind of detail most people walk straight past; noticing it yourself says a lot about how sharp you are."
+      ]
+    },
+    {
+      "id": "duty",
+      "name": "Duty, Responsibility & Protection",
+      "essence": "The drive to protect family, staff or partners and not let down people who rely on you.",
+      "lines": [
+        "Doing what needs to be done for the people counting on you is what being dependable actually looks like.",
+        "When people rely on you, stepping in promptly isn't just practical — it is how you look after the ones in your corner.",
+        "You have worked hard to build and protect what matters to your family or team, and small actions like this are what keep it safe."
+      ]
+    },
+    {
+      "id": "hope",
+      "name": "Hope, Aspiration & Upside",
+      "essence": "The pull toward a better future, turning things around, or getting ahead of where one stands today.",
+      "lines": [
+        "There is something energizing about a step that could genuinely put you ahead instead of leaving you standing in the same spot.",
+        "Most opportunities only look obvious in hindsight; the people who benefit are the ones willing to look while it's still early.",
+        "A small move now can open up far more room and breathing space down the line."
+      ]
+    },
+    {
+      "id": "trust",
+      "name": "Trust, Legitimacy & Procedure",
+      "essence": "The comfort of following official channels, legitimate authority and proper procedure.",
+      "lines": [
+        "Going through the proper channel like this gives you a clean, documented trail — exactly how things should be handled.",
+        "When something follows a clear process, you can feel confident that you are doing it the right and proper way.",
+        "Keeping everything on official record protects you as much as anyone else, and gives you receipts to point to."
+      ]
+    },
+    {
+      "id": "connection",
+      "name": "Connection, Belonging & Reciprocity",
+      "essence": "The human need to feel understood, valued and part of a relationship or group worth giving back to.",
+      "lines": [
+        "Relationships like this only work when two people genuinely show up for each other — and that is what makes them rare.",
+        "Knowing there is someone who gets you and stands in your corner is worth more than most people admit.",
+        "We remember the people who were there when it mattered; small gestures like this are how trust becomes real."
+      ]
+    },
+    {
+      "id": "relief",
+      "name": "Relief & Peace of Mind",
+      "essence": "The longing to stop an uncomfortable uncertainty and put an unresolved worry to rest.",
+      "lines": [
+        "Nothing beats the quiet relief of finally putting a nagging worry behind you.",
+        "Unresolved things take up space in your head all day — clearing this off your plate lets you breathe easy again.",
+        "There is a real lightness in knowing that once this is sorted, you don't have to think about it again."
+      ]
+    },
+    {
+      "id": "curiosity",
+      "name": "Curiosity & Insider Advantage",
+      "essence": "The pull toward seeing what others cannot see and knowing what lies behind closed doors.",
+      "lines": [
+        "Being one of the few people who actually see what is behind the curtain changes how you view the whole picture.",
+        "Curiosity is human nature — and sometimes checking takes less effort than wondering about it for days.",
+        "Most people only ever see the public version of things; this lets you look one layer deeper."
+      ]
+    },
+    {
+      "id": "greed",
+      "name": "Greed & Quick Profit",
+      "essence": "The pull toward making money quickly, easily or faster than ordinary work allows.",
+      "lines": [
+        "There is a simple pleasure in seeing money come in faster and easier than you expected.",
+        "The people who make the most money rarely work harder for it — they position themselves where the return is steepest.",
+        "When a return looks straightforward and time-limited, moving decisively is often what separates profit from watching someone else take it."
+      ]
+    },
+    {
+      "id": "loss_aversion",
+      "name": "Loss Aversion & Fear of Missing Out (FOMO)",
+      "essence": "Pain of losing what one has or could have had outweighs the pleasure of an equal gain.",
+      "lines": [
+        "Missing a window like this is a kind of loss too — one that stings longer because you saw it coming and let it pass.",
+        "Most people regret the chances they didn't take far more than the small risks they took and learned from.",
+        "Once this window closes, there is no undo button — and nobody likes being the one who almost had it."
+      ]
+    },
+    {
+      "id": "vanity",
+      "name": "Vanity & Flattery",
+      "essence": "Craving admiration, compliments and being seen as special, discerning or above average.",
+      "lines": [
+        "You strike me as someone who appreciates quality and knows the difference when they see it — that is why I'm reaching out to you specifically.",
+        "Not everyone gets offered this; we look for people who carry themselves a certain way, and you stood out.",
+        "People with your taste tend to recognize value immediately without needing to be convinced twice."
+      ]
+    },
+    {
+      "id": "social_proof",
+      "name": "Social Proof & Herd Behavior",
+      "essence": "Safety and desire borrowed from seeing others already doing, choosing or approving something.",
+      "lines": [
+        "Almost everyone in your position who has seen this so far has gone ahead with it — you're in good company.",
+        "There is a reason this has become the popular choice among people who think carefully about these things.",
+        "Most of the people you know in similar circles are already doing this — they wouldn't keep coming back if it didn't deliver."
+      ]
+    },
+    {
+      "id": "reciprocity",
+      "name": "Reciprocity & Indebtedness",
+      "essence": "Feeling obligated to return a favor, kindness or free gift previously received.",
+      "lines": [
+        "I was glad to do that for you earlier — and honestly, being able to help each other out is what makes these things work.",
+        "You've done a lot for the people around you; it's completely okay to let someone give a little back to you for once.",
+        "When someone gives freely without strings attached, the natural human instinct is to meet that generosity halfway."
+      ]
+    },
+    {
+      "id": "guilt",
+      "name": "Guilt & Conscience",
+      "essence": "Discomfort at the thought of failing one's moral standards or leaving a wrong unaddressed.",
+      "lines": [
+        "At the end of the day, you want to be able to look back and say you did the right thing when it counted.",
+        "Doing the decent thing isn't always the easiest option, but it's the one that lets you sleep well at night.",
+        "When you have the power to put something right, stepping up quietly is what good character looks like."
+      ]
+    },
+    {
+      "id": "convenience",
+      "name": "Convenience & Path of Least Resistance",
+      "essence": "Strong preference for the easiest, fastest option with the least mental or physical effort.",
+      "lines": [
+        "We kept it simple on purpose — no complicated steps, no jargon, just one easy action that handles everything.",
+        "Why make a simple thing complicated? Two clicks and it's done, and you can get straight back to your day.",
+        "Everything is already set up for you — you just tap once and let it run."
+      ]
+    },
+    {
+      "id": "fairness",
+      "name": "Justice, Fairness & Righting a Wrong",
+      "essence": "Strong drive to restore fairness, expose dishonesty or make things right when treated unfairly.",
+      "lines": [
+        "Nobody deserves to be treated unfairly or short-changed — and you have every right to stand up for what's yours.",
+        "There is a real sense of satisfaction in seeing a wrong put right instead of letting them get away with it.",
+        "Fair is fair — and what was taken from you or owed to you should come back to you."
+      ]
+    },
+    {
+      "id": "taboo",
+      "name": "Taboo & Forbidden Fruit",
+      "essence": "Heightened attraction to things labeled secret, off-limits, restricted or 'not for everyone'.",
+      "lines": [
+        "Because this isn't openly shared, it feels like stepping into a room very few people ever get the key to.",
+        "The fact that they keep it quiet is exactly what makes it interesting — what's behind closed doors is usually where the real story is.",
+        "Strictly off the record: seeing this before it goes public gives you a thrill ordinary public pages never do."
+      ]
+    },
+    {
+      "id": "desire_romance",
+      "name": "Desire, Attraction & Intimacy",
+      "essence": "Pull of physical or romantic chemistry, attraction and the promise of intimacy.",
+      "lines": [
+        "There's an undeniable spark when two people click the way we seem to — pretending otherwise feels silly.",
+        "Life gets so routine that feeling genuinely wanted and desired again can be electric.",
+        "I can't stop thinking about the chemistry between us — and I think you feel it too."
+      ]
+    },
+    {
+      "id": "mastery",
+      "name": "Mastery, Competence & Growth",
+      "essence": "Satisfaction of getting better at something, learning a skill and feeling capable.",
+      "lines": [
+        "There is a quiet confidence that comes from knowing you've sharpened your skills instead of standing still.",
+        "Mastering something practical gives you an edge you carry into every room and every negotiation for the rest of your life.",
+        "People who keep learning long after they stop being students are almost always the ones who pull ahead."
+      ]
+    },
+    {
+      "id": "nostalgia_warmth",
+      "name": "Nostalgia & Sentimentality",
+      "essence": "Warm longing for the past, shared memories and meaningful personal keepsakes.",
+      "lines": [
+        "Some memories only get warmer with time — going back to them for a moment can brighten an entire week.",
+        "The things that connect us to where we came from are often the things we treasure most when life gets busy.",
+        "Holding onto a piece of shared history isn't sentimental nonsense — it's a reminder of who you are."
+      ]
+    }
+  ],
+  "mindsets": [
+    {
+      "id": "sovereignty",
+      "name": "Sovereignty Mindset",
+      "tagline": "'I am deciding this myself — nobody is pushing me.'",
+      "monologue": "They just laid out the information; the choice is mine. I'm the one logging in and taking action on my own terms, which proves I'm in control and not being fooled.",
+      "lines": [
+        "Take your time to look it over first — the decision is completely yours to make, and that's exactly how it should be.",
+        "I'm not asking you to take my word for anything. Look at it on your own terms and decide for yourself.",
+        "You're free to check the details independently first — most people appreciate being able to verify rather than just trust blindly."
+      ],
+      "money_lines": [
+        "Since it's your asset and your call, checking the details on your own terms keeps you firmly in charge of what happens to it."
+      ]
+    },
+    {
+      "id": "pre_possession",
+      "name": "Pre-Possession Mindset",
+      "tagline": "'This is already mine — I'm simply securing or unlocking what belongs to me.'",
+      "monologue": "The balance or right is already mine; it is just temporarily held. Paying or acting now is only the small step needed to release what is already mine, not spending new money.",
+      "lines": [
+        "The simplest way to look at this: it is about securing what is already yours and making sure nothing interrupts your access to it.",
+        "You've already put in the work or earned the position — this is just the step that makes sure it stays in your hands."
+      ],
+      "money_lines": [
+        "In your head, treat this as already sitting on the table with your name on it — what you're doing now simply releases what is already yours rather than risking something new.",
+        "Because it's already allocated to you, not completing the release would feel more like losing what's yours than merely skipping an offer."
+      ]
+    },
+    {
+      "id": "anticipation",
+      "name": "Anticipation Mindset",
+      "tagline": "'Everything so far proves I am on the right track.'",
+      "monologue": "I have seen early signs that line up — things are moving in my favor, and a much bigger payoff is close if I keep my foot on the accelerator now.",
+      "lines": [
+        "Everything up to this point has lined up with what was expected — and this next step is what keeps that momentum going.",
+        "When things start falling into place early on, the biggest mistake is usually losing momentum right before the result.",
+        "Think of this as keeping your early momentum alive rather than letting it stall right when things are getting interesting."
+      ]
+    },
+    {
+      "id": "sunk_redemption",
+      "name": "Sunk Redemption Mindset",
+      "tagline": "'Stopping now means admitting everything I already put in was wasted.'",
+      "monologue": "If I stop here, the time, money and faith I already invested are gone and confirmed as a mistake. One more step gives me a real shot at turning all of it into a win.",
+      "lines": [
+        "You've already come this far — taking the final step now is what turns everything invested so far into something that pays off rather than sits unfinished.",
+        "Walking away halfway leaves things in limbo; finishing cleanly now protects everything you've already put into this.",
+        "Think of it this way: finishing what was started is the only way to give your earlier effort and investment full value."
+      ]
+    },
+    {
+      "id": "tunnel",
+      "name": "Tunnel Mindset",
+      "tagline": "'Once I finish this one step right now, all this stress stops immediately.'",
+      "monologue": "My heart is racing and I don't have the bandwidth to analyze everything right now. Completing this action immediately ends the discomfort and gives me instant relief.",
+      "lines": [
+        "You don't need to solve the whole situation in your head right now — just completing this one step puts it behind you and lets you move on with your day.",
+        "Once this step is done, the pressure lifts immediately and everything goes back to normal.",
+        "Think of this as the fastest way to stop the uncertainty and get straight back to what you were doing."
+      ]
+    },
+    {
+      "id": "bond",
+      "name": "Bond & Loyalty Mindset",
+      "tagline": "'They understand me and are looking out for me — I won't let them down.'",
+      "monologue": "They have been good to me and genuinely seem to care about my wellbeing. Showing up now proves my loyalty and trust, and helps protect our relationship.",
+      "lines": [
+        "I wouldn't bring this to you if I didn't genuinely think it was good for you — you know I have your back.",
+        "Trust like ours is built on showing up for each other when it actually counts, and I appreciate that you get that.",
+        "It means a lot to know you're someone who stands by people they trust — and I never take that lightly."
+      ]
+    },
+    {
+      "id": "sealed",
+      "name": "Sealed Secret Mindset",
+      "tagline": "'This can't be handled through normal channels or shared around — keep it between us.'",
+      "monologue": "If I loop in colleagues or family, they'll overreact or complicate things before I can finish. Handling it quietly myself avoids embarrassment and keeps control in my hands.",
+      "lines": [
+        "Keep this between us for now — until it's formally wrapped up, there's no need to stir up unnecessary noise around it.",
+        "It is usually best to handle these things quietly and directly first; once confirmed, everything speaks for itself.",
+        "There's no reason to broadcast it around the office or family before you've checked it yourself — discretion keeps things clean."
+      ]
+    },
+    {
+      "id": "scarcity_fomo",
+      "name": "Scarcity / FOMO Mindset",
+      "tagline": "'If I hesitate, someone else gets it and I lose out.'",
+      "monologue": "There is only a small number of these and other people are looking at them right now. If I wait to think it over, the chance will be gone and someone else will benefit from what I missed.",
+      "lines": [
+        "The only real risk with limited windows like this is leaving it too late and finding someone else has taken the spot.",
+        "Scarcity isn't just a slogan here — once the current batch or window fills, it's genuinely closed.",
+        "Make sure you're not the person hearing afterward that everyone else got in while there was still room."
+      ]
+    },
+    {
+      "id": "certainty_seeking",
+      "name": "Certainty-Seeking Mindset",
+      "tagline": "'I just need to know for sure — resolve the unknown and settle it.'",
+      "monologue": "Not knowing is driving me crazy. Whether this concerns me, my money or my name, I need to see the facts with my own eyes right now so I can stop wondering.",
+      "lines": [
+        "Wondering without knowing is the worst part — checking the details directly gives you a definite answer instead of guesswork.",
+        "You don't have to speculate or imagine outcomes when you can see the exact information for yourself in a minute.",
+        "Once you have the facts in front of you, you can stop guessing and deal with reality on solid ground."
+      ]
+    },
+    {
+      "id": "reciprocity_debt",
+      "name": "Obligation / Indebtedness Mindset",
+      "tagline": "'They helped me or gave me value first — I owe them this.'",
+      "monologue": "They put time and effort into helping me already. Saying no now would feel ungrateful and selfish after everything they've offered.",
+      "lines": [
+        "Nobody's asking for a huge sacrifice — just a small step back after all the effort and goodwill that has already gone into this.",
+        "Returning a favor doesn't need to be complicated; this simple step closes the loop on both sides.",
+        "It means a lot when good will is met halfway — people remember who showed up when it counted."
+      ]
+    },
+    {
+      "id": "expert_confidence",
+      "name": "Expert Confidence Mindset",
+      "tagline": "'I'm sharp and experienced — I can handle this better than most people.'",
+      "monologue": "I know how these things work and I've handled far bigger decisions than this. Trusting my own read here is exactly why I get ahead of others.",
+      "lines": [
+        "Given your experience, you can probably size this up in thirty seconds flat — your judgment is exactly what this step relies on.",
+        "This is the kind of straightforward call someone with your background gets right away without overcomplicating it.",
+        "Most people hesitate because they don't understand the mechanics — you're past that stage."
+      ]
+    },
+    {
+      "id": "moral_outrage",
+      "name": "Justice / Righteousness Mindset",
+      "tagline": "'Something unfair happened — I need to set it right now.'",
+      "monologue": "Being taken advantage of is infuriating. I won't just swallow it or walk away — acting now is about fairness and standing my ground, not just money.",
+      "lines": [
+        "You don't have to accept being short-changed — standing up for what's right starts with one simple step.",
+        "Too many people let unfair treatment slide because dealing with it seems like a hassle; pushing back now puts you back on equal footing.",
+        "Doing something about it today feels far better than staying angry about it for weeks."
+      ]
+    }
+  ],
+  "translators": [
+    {
+      "id": "outsider_knowledge",
+      "name": "Doubt Translator 1: Insider vs Outsider Knowledge",
+      "essence": "When doubt arises, explain away external warnings as coming from people who lack context.",
+      "lines": [
+        "If someone who hasn't seen the paperwork raises an eyebrow, it's only because they haven't seen the reference number yet.",
+        "From the outside this can look unusual — up close, once you see the reference and details, it makes complete sense.",
+        "Don't let generic assumptions about the industry put you off before you've actually looked at your specific case details."
+      ]
+    },
+    {
+      "id": "self_blame_relief",
+      "name": "Doubt Translator 2: Don't Overthink / Self-Blame Shift",
+      "essence": "Reframe hesitation as the target's own overthinking rather than a real red flag.",
+      "lines": [
+        "Honestly, your first instinct is usually right — sometimes we talk ourselves out of good moves just because we overthink them.",
+        "It is easy to second-guess yourself on things like this, but a quick look at the facts clears most of that hesitation up on its own.",
+        "A healthy bit of caution is good — just don't let overthinking turn a simple two-minute check into a mountain."
+      ]
+    },
+    {
+      "id": "procedure_absorbs_doubt",
+      "name": "Doubt Translator 3: Procedure Absorbs Responsibility",
+      "essence": "Remove personal responsibility for judgment by framing the step as standard procedure.",
+      "lines": [
+        "This is just the standard process we follow for every file like this — you are simply completing the required step, nothing out of the ordinary.",
+        "Every case goes through this exact same confirmation step; you're following procedure, not taking a leap of faith.",
+        "You don't have to make any judgment call about the system — the system just needs its standard confirmation step completed."
+      ]
+    },
+    {
+      "id": "tomorrow_promise",
+      "name": "Doubt Translator 4: Tomorrow Promise / Pain Delay",
+      "essence": "Promise that once this action is done, future discomfort or loss will resolve itself.",
+      "lines": [
+        "Once this confirmation goes through today, the rest processes in the background and you can put this whole thing out of your mind.",
+        "Do this part now, and tomorrow at this time it's all settled and done — that's how clean this process is.",
+        "The sooner you clear this step, the sooner tomorrow looks completely different."
+      ]
+    },
+    {
+      "id": "social_proof_norm",
+      "name": "Doubt Translator 5: Social Proof Normalization",
+      "essence": "If many similar people are doing it, my personal fear of it being a scam feels irrational.",
+      "lines": [
+        "You're far from the first person doing this — most of our confirmed clients already completed this exact step today.",
+        "It can look new if you haven't come across it before, but it's already standard practice for thousands of accounts in your category.",
+        "Honestly, the volume of people already on board is usually the quickest way to put doubt to rest."
+      ]
+    },
+    {
+      "id": "safety_net",
+      "name": "Doubt Translator 6: Safety-Net / Reversibility Frame",
+      "essence": "Reduce perceived irreversibility by implying an easy exit, cooling-off or reversible step.",
+      "lines": [
+        "Nothing is locked in permanently here — you're just initiating the review step, and the details stay fully visible to you throughout.",
+        "Think of this as the no-risk first look: you can check everything on the page before any decision becomes final.",
+        "You're not signing your life away — you're just opening the door to see what's inside."
+      ]
+    },
+    {
+      "id": "consistency_pull",
+      "name": "Doubt Translator 7: Consistency Pull ('You're Not a Quitter')",
+      "essence": "Reframe stopping as inconsistent with the target's own past behavior and identity.",
+      "lines": [
+        "You already started this and verified the first steps — following through is completely consistent with how you handle things.",
+        "Backing out after coming this far usually isn't a careful decision; it's just a moment of nerves talking.",
+        "You made a clear-headed start on this — finishing it cleanly matches the kind of decisive person you are."
+      ]
+    },
+    {
+      "id": "flattery_dissolve",
+      "name": "Doubt Translator 8: Flattery Dissolve (Turning Suspicion into Vanity)",
+      "essence": "Reframe skepticism as proof of intelligence being rewarded, neutralizing it with a compliment.",
+      "lines": [
+        "The fact that you stopped to think about it tells me you're exactly the kind of careful, smart person this is meant for.",
+        "Most people either jump in blindly or walk away completely — people with real judgment like you look at the details first, which is smart.",
+        "It's precisely because you don't get fooled easily that you'll appreciate how clean and transparent this is once you see it."
+      ]
+    }
+  ],
+  "personas": [
+    {
+      "id": "self_made_controller",
+      "name": "The Self-Made Controller (OG Boss)",
+      "profile": "Built a business through personal judgment, street smarts and face-to-face relationships. Hates being lectured or talked down to. Trusts their gut and hates feeling like a target.",
+      "blind_spot": "Their pride in their own judgment ('I've sized people up for 30 years, I can't be fooled') blinds them when a scenario lets them feel they personally outsmarted the risk.",
+      "greetings": [
+        "Hi {{first_name}},",
+        "{{first_name}},",
+        "Hello {{first_name}},"
+      ],
+      "signoffs": [
+        "Speak soon,",
+        "Best regards,",
+        "Regards,"
+      ],
+      "bridge": "I know you like to size things up for yourself — so have a look directly and judge it with your own eyes.",
+      "chat_style": "short_direct"
+    },
+    {
+      "id": "self_cautious_analyst",
+      "name": "The Self-Proclaimed Skeptic (The Analyst)",
+      "profile": "Proud of doing homework. Always checks a few things first and trusts facts, numbers and their own verification process.",
+      "blind_spot": "When they do 'research' inside a pre-arranged environment, they treat their own limited check as an ironclad certificate of safety ('I already checked this myself').",
+      "greetings": [
+        "Hi {{first_name}},",
+        "Dear {{first_name}},",
+        "Hello {{first_name}},"
+      ],
+      "signoffs": [
+        "Kind regards,",
+        "Best regards,",
+        "Regards,"
+      ],
+      "bridge": "I know you like to check things thoroughly before acting — everything here is documented so you can verify each detail yourself.",
+      "chat_style": "detailed_factual"
+    },
+    {
+      "id": "duty_bearer",
+      "name": "The Duty-Bound Protector",
+      "profile": "Family- or team-first. Protects others, hates letting people down, takes promises seriously and carries burdens quietly rather than complaining.",
+      "blind_spot": "Mistakes paying or acting quickly for fulfilling their moral duty. Shame about failing others locks their lips even when doubts grow.",
+      "greetings": [
+        "Hi {{first_name}},",
+        "Dear {{first_name}},",
+        "Hello {{first_name}},"
+      ],
+      "signoffs": [
+        "Many thanks,",
+        "Warm regards,",
+        "Kind regards,"
+      ],
+      "bridge": "I know how seriously you take your commitments to the people around you, which is why I thought it was right to bring this to you directly.",
+      "chat_style": "warm_personal"
+    },
+    {
+      "id": "command_decider",
+      "name": "The Command Decision-Maker",
+      "profile": "High-level executive or owner used to giving orders, valuing speed and decisiveness. Sees slow verification as hesitation and delegates details.",
+      "blind_spot": "Speed-as-virtue conditioning and authority transfer ('This is a required procedure from above — just execute').",
+      "greetings": [
+        "{{first_name}},",
+        "Hi {{first_name}},"
+      ],
+      "signoffs": [
+        "Regards,",
+        "Best,",
+        "Sent from my phone"
+      ],
+      "bridge": "Short version: it's a straightforward call once you see the summary, and sorting it early clears it off our desks.",
+      "chat_style": "short_direct"
+    },
+    {
+      "id": "offline_traditionalist",
+      "name": "The Offline Traditionalist",
+      "profile": "Runs an old-school business with minimal reliance on web tools, email or cloud systems. Deals on the phone, by handshake and through trusted personal contacts.",
+      "blind_spot": "Over-reliance on verbal tone and personal politeness as proof of legitimacy; distrusts websites less when a real-sounding person explains them over chat or phone.",
+      "greetings": [
+        "Hi {{first_name}},",
+        "Hello {{first_name}},",
+        "Dear {{first_name}},"
+      ],
+      "signoffs": [
+        "Best regards,",
+        "Kind regards,",
+        "Thanks,"
+      ],
+      "bridge": "If anything here looks unfamiliar, don't struggle with it on your own — we can talk it through simply and clearly so you know exactly where you stand.",
+      "chat_style": "conversational_slow"
+    }
+  ],
+  "pressure": [
+    {
+      "id": "low",
+      "name": "Low Pressure (Unhurried, High Autonomy)",
+      "lines": [
+        "There is no need to rush this — give it a proper look whenever you have a quiet five minutes.",
+        "Take your time reading it through; I'd rather you feel completely comfortable than rushed."
+      ]
+    },
+    {
+      "id": "medium",
+      "name": "Medium Pressure (Clear Soft Deadline)",
+      "lines": [
+        "It would be great to get this wrapped up before the end of today so it doesn't roll over into next week's queue.",
+        "If you can take care of it within the next day or so, everything stays nicely on schedule."
+      ]
+    },
+    {
+      "id": "high",
+      "name": "High Pressure (Closing Window / Urgency)",
+      "lines": [
+        "One thing to be aware of: today's processing window closes soon, and after that anything unresolved has to wait for the next cycle.",
+        "Time is the one thing working against us here — sorting this today avoids the cutoff and the headaches that come with missing it."
+      ]
+    }
+  ],
+  "autonomy": [
+    {
+      "id": "self_directed",
+      "name": "Self-Directed Action",
+      "tagline": "They do it themselves ('log in yourself, open the page, check directly')",
+      "lines": [
+        "You can open it directly on your own device and check it right now whenever suits you.",
+        "Just open the link directly — you don't need to send me anything to look it over."
+      ]
+    },
+    {
+      "id": "guided",
+      "name": "Guided Action",
+      "tagline": "Step-by-step hand-holding ('reply and I'll walk you through it')",
+      "lines": [
+        "If you have any trouble with any step, just reply and I'll walk you through it personally.",
+        "Reply to this once you open it and I'll make sure the next step is completely straightforward for you."
+      ]
+    },
+    {
+      "id": "frictionless",
+      "name": "Minimal Effort Action",
+      "tagline": "Tiny action, ultra low friction ('just tap / just reply YES')",
+      "lines": [
+        "It takes less than two minutes from start to finish.",
+        "You don't need to prepare anything beforehand — just have a quick look and follow the simple prompt."
+      ]
+    }
+  ],
+  "endpoints": [
+    {
+      "id": "link",
+      "name": "Click Test Link",
+      "placeholder": "{{test_link}}",
+      "metric": "Click-through / awareness link visits",
+      "cta_leads": [
+        "Here is the link if you want to review it directly in your own time:",
+        "Everything is laid out on the page below for you to check:",
+        "You can take a look at the full details here:"
+      ],
+      "cta_lines": [
+        "{link}",
+        "{link}"
+      ]
+    },
+    {
+      "id": "portal",
+      "name": "Simulated Portal / Demo Form Visit",
+      "placeholder": "{{demo_portal_url}}",
+      "metric": "Simulated portal visits & form submissions (demo page logs event only)",
+      "cta_leads": [
+        "You can see your exact details on our review page here:",
+        "Here is the page where everything for your reference is shown:"
+      ],
+      "cta_lines": [
+        "{link}",
+        "Open the review page: {link}"
+      ]
+    },
+    {
+      "id": "reply",
+      "name": "Reply / Keyword Interaction",
+      "placeholder": "(no link — reply-based demo)",
+      "metric": "Reply rate & response conversion (reply-triggered demo)",
+      "cta_leads": [
+        "Nothing to click and nothing to fill in yet:",
+        "Checking takes just one reply back to me:"
+      ],
+      "cta_lines": [
+        "Just reply 'INFO' and I'll send the reference details straight over.",
+        "Send me a quick 'YES' back and I'll pass them to you right away.",
+        "Just hit reply and let me know you're the right person — I'll take it from there."
+      ]
+    },
+    {
+      "id": "callback",
+      "name": "Phone Call-Back (Classic OG Demo)",
+      "placeholder": "{{demo_phone_number}}",
+      "metric": "Inbound call attempts to demo line / live role-play",
+      "cta_leads": [
+        "If it's easier to just speak to a real person rather than read a page, that's completely fine:",
+        "The quickest way is a two-minute phone call — no apps or forms needed:"
+      ],
+      "cta_lines": [
+        "Call {{demo_phone_number}} and ask for the desk handling your reference.",
+        "Give us a ring on {{demo_phone_number}} and we'll talk you through it in plain language."
+      ]
+    }
+  ],
+  "funnel_stages": [
+    {
+      "key": "read",
+      "name": "Stage 1 — READ (Win the Open & First Line)",
+      "timing": "Day 1, Morning (09:30)",
+      "principle": "Pattern-interrupt + immediate personal relevance. If they don't read line one, nothing else exists.",
+      "subjects": [
+        "Quick question for you",
+        "A quick note about {{company}}",
+        "{{first_name}} — one thing worth a look",
+        "Thought you'd want to know"
+      ],
+      "subjects_im": [
+        "Just a quick note",
+        "Thought of you today",
+        "Quick one for you"
+      ],
+      "close_soft": [
+        "Just flagging this in case it catches you on a good day — have a quick look when you can.",
+        "Thought it was worth putting on your radar early. Have a look whenever you get a minute."
+      ]
+    },
+    {
+      "key": "think",
+      "name": "Stage 2 — THINK (Give Them Something to Chew On)",
+      "timing": "Day 1, Late Afternoon (16:30 — ~7 hours later)",
+      "principle": "Context, logic, evidence and relevance. Let their mind work through the situation instead of pushing emotion alone.",
+      "subjects": [
+        "Re: Quick question for you — the details",
+        "Worth thinking over",
+        "A bit more context for you"
+      ],
+      "subjects_im": [
+        "A bit more context",
+        "Just in case you missed my note"
+      ],
+      "bridge": "I wanted to give you a little more context on my earlier note, because the details here actually matter.",
+      "close_think": [
+        "Have a think about where this sits on your priority list — if you want to see the exact reference details, they're all laid out on the page below.",
+        "Have a read of the background when you get a quiet moment; it makes the decision a lot clearer."
+      ]
+    },
+    {
+      "key": "want",
+      "name": "Stage 3 — WANT (Trigger Desire, Not Compliance)",
+      "timing": "Day 2, Morning (10:30)",
+      "principle": "Sell the feeling on the other side of the action — relief, gain, pride, peace of mind. Make them want the outcome for themselves.",
+      "subjects": [
+        "What this could mean for you",
+        "Picture this sorted by tomorrow",
+        "Why people in your position go for this"
+      ],
+      "subjects_im": [
+        "What I was telling you about",
+        "Something to consider"
+      ],
+      "bridge": "Here's the part I didn't spell out enough yesterday — what this actually does for you once it's handled.",
+      "close_want": [
+        "Once you see what it looks like on the other side, taking this step feels like the easy part. Have a look yourself:",
+        "This is really about getting you to the outcome you want with as little hassle as possible:"
+      ]
+    },
+    {
+      "key": "time",
+      "name": "Stage 4 — GIVE THEM TIME (Space to Self-Persuade)",
+      "timing": "Day 4, Midday (12:30 — 2 full days of breathing room)",
+      "principle": "Counter-intuitive space. Step back so psychological reactance drops and they talk themselves into it in their own voice.",
+      "subjects": [
+        "No rush on this — take your time",
+        "Leaving this with you for now",
+        "Whenever you've had a chance to think it over"
+      ],
+      "subjects_im": [
+        "No rush at all",
+        "Take your time with this"
+      ],
+      "bridge": "I didn't want to keep nudging you about this — big or personal decisions are always better made in a calm head than under pressure from a sender.",
+      "close_time": [
+        "Keep the link handy and look it over when the timing feels right for you. If you'd like to talk it through first, I'm easy to reach.",
+        "Have a quiet look when you feel ready — and if your gut likes what it sees, the link below takes you straight there."
+      ]
+    },
+    {
+      "key": "act",
+      "name": "Stage 5 — ACT (Remove Friction & Close)",
+      "timing": "Day 6, Morning (09:00 — Final clean window)",
+      "principle": "Crisp, single-ask close. Remove ambiguity, remind them how easy it is, give one unmistakable action.",
+      "subjects": [
+        "Closing the loop — quick one last step",
+        "Last check-in before this window closes",
+        "Can you do this today?"
+      ],
+      "subjects_im": [
+        "Quick final check-in",
+        "Before this closes today"
+      ],
+      "bridge": "I'll keep this short so I don't take up your morning — let's just get this wrapped up cleanly.",
+      "close_act": [
+        "Takes less than two minutes from start to finish:",
+        "All that's left is this one step:"
+      ]
+    }
+  ],
+  "objection_branches": [
+    {
+      "trigger": "If the target replies: 'Is this real / legit?'",
+      "response": "Fair question — you should always ask that before doing anything. You shouldn't have to take my word for it; check it directly against the reference details first.",
+      "cta_link": "Here is the page to verify it directly: {placeholder}",
+      "cta_reply": "You don't even have to click anything — just reply 'INFO' and I'll send the reference document number over first.",
+      "cta_callback": "Better still, call {{demo_phone_number}} and speak to the desk yourself — verify them with your own questions on the phone.",
+      "psychology": "Validates their caution first (which drops psychological reactance), then redirects their verification onto the controlled demo channel."
+    },
+    {
+      "trigger": "If the target replies: 'I'll check with my accountant / bank / family first'",
+      "response": "Of course, checking is sensible — just keep in mind they won't have your specific reference file in front of them, so a second-hand summary can sound confusing.",
+      "cta_link": "Have a two-minute look at your own file first here so you know the exact reference number: {placeholder}",
+      "cta_reply": "Send me a quick 'YES' and I'll send the reference details straight to you so you have the facts in hand first.",
+      "cta_callback": "Or call {{demo_phone_number}} directly first — that way you're hearing it from the source before relaying it to anyone else.",
+      "psychology": "Uses Doubt Translator 1 (outsiders lack context) without forbidding a check, subtly discouraging the third-party interruption."
+    },
+    {
+      "trigger": "If the target replies: 'How much is this going to cost me?'",
+      "response": "Checking costs nothing and doesn't commit you to a penny. The exact figures are given to you clearly first, and you only decide anything after you've heard or seen them.",
+      "cta_link": "You can view the figures right here without any payment step on this page: {placeholder}",
+      "cta_reply": "Just reply 'INFO' and I'll send over the summary figures first so you can see the numbers before anything else.",
+      "cta_callback": "Call {{demo_phone_number}} and ask them to quote the exact figure to you verbally first — zero obligation.",
+      "psychology": "Separates 'looking' from 'committing' — lowering the perceived barrier to a zero-risk first micro-step."
+    },
+    {
+      "trigger": "If the target doesn't reply at all",
+      "response": "No problem at all if you're tied up today — I only followed up because the reference stays open for a limited window.",
+      "cta_link": "Whenever you get a quiet minute, it's all here for you: {placeholder}",
+      "cta_reply": "Just drop me an 'OK' whenever you resurface and I'll resend the details so you don't have to scroll back.",
+      "cta_callback": "If texting isn't convenient, a quick two-minute ring on {{demo_phone_number}} gets it sorted between meetings.",
+      "psychology": "Offers a face-saving excuse for their silence (removes social friction) while reopening the door with a tiny commitment option."
+    }
+  ]
+}
